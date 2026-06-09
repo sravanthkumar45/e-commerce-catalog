@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaStore | Indian Retail Marketplace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="logo-btn" style="cursor: pointer;">
+                <span class="brand-text">Mega<span class="highlight">Store</span></span>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search for products, brands, electronics and more...">
+                <button class="search-btn" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="nav-actions">
+                <span class="user-greet" id="login-nav-btn"><i class="fa-regular fa-user"></i> <span id="user-status-text">Sign In</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="products-section">
+            <h2 class="section-title" id="market-title">Today's Trending Deals</h2>
+            <div id="products-grid" class="products-grid"></div>
+        </section>
+
+        <aside class="cart-section">
+            <h2 class="cart-title"><i class="fa-solid fa-cart-shopping"></i> My Cart</h2>
+            <div id="cart-items" class="cart-items">
+                <p class="empty-message">Your cart is currently empty.</p>
+            </div>
+            
+            <div class="cart-summary-box">
+                <div class="price-row header-row">PRICE DETAILS</div>
+                <hr>
+                <div class="price-row total-row">
+                    <span>Total Amount</span>
+                    <span class="total-price">₹<span id="total-amount">0.00</span></span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </aside>
+    </main>
+
+    <div class="login-modal-overlay" id="login-modal">
+        <div class="login-modal-card">
+            <button class="close-modal-btn" id="close-modal">&times;</button>
+            <div class="login-split">
+                <div class="login-left-banner">
+                    <h2>Login</h2>
+                    <p>Get access to your Orders, Wishlist and Recommendations</p>
+                </div>
+                <div class="login-right-form">
+                    <form id="login-form">
+                        <div class="form-group">
+                            <input type="email" id="login-email" required placeholder=" ">
+                            <label>Enter Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="login-password" required placeholder=" ">
+                            <label>Enter Password</label>
+                        </div>
+                        <p class="terms-text">By continuing, you agree to MegaStore's Terms of Use and Privacy Policy.</p>
+                        <button type="submit" class="form-submit-btn">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
